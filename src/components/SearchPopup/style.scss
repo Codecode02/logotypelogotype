@@ -1,0 +1,145 @@
+body {
+    &.popup-open {
+        overflow: hidden;
+    }
+}
+
+.popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.6);
+    z-index: 2;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 8.2rem;
+    padding-inline: 2rem;
+}
+
+.search-popup {
+    max-width: 700px;
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 3px;
+    padding: 6.4rem 4rem 4.5rem;
+    position: relative;
+    box-shadow: 0 0 0 1px #E9E9E9;
+
+}
+
+.search-popup-content {
+    position: relative;
+}
+
+.search-input {
+    width: 100%;
+    height: 40px;
+    border-radius: 2px;
+    border: none;
+    box-shadow: 0 0 1px 1px rgba(0, 0, 0, 0.5);
+    padding: 0 4rem 0 1.5rem;
+    color: #282A30;
+    background-color: transparent;
+}
+
+// input[type="search"]::-webkit-search-cancel-button {
+//     -webkit-appearance: none;
+//     appearance: none;
+// }
+
+.input-inner-search-btn {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 40px;
+    height: 40px;
+    border: none;
+    outline: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.loop-icon-search-inner {
+    color: #282A30;
+    font-size: 1.8rem;
+}
+
+.search-input{
+    font-size: 1.6rem;
+}
+
+.result-item {
+    width: 100%;
+    font-size: 1.4rem;
+    line-height: 1.6rem;
+    padding: 1rem 1.5rem;
+    cursor: pointer;
+    color: rgba(#282A30, 1);
+    border-radius: 2px;
+    transition: background-color 240ms;
+
+    &:hover {
+        background-color: #E9E9E9;
+    }
+}
+
+
+.popup-close-btn {
+    border: none;
+    outline: none;
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.2rem;
+    cursor: pointer;
+
+    &:hover {
+        .popup-close-icon {
+            color: rgba(0, 0, 0, 0.7);
+        }
+    }
+}
+
+.popup-close-icon {
+    font-size: 1.6rem;
+    transition: color 240ms;
+    color:#000000;
+}
+
+.input-inner-search-btn {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 40px;
+    height: 40px;
+    border: none;
+    outline: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.loop-icon-search-inner {
+    color: #282A30;
+    font-size: 1.8rem;
+}
+
+
+@media screen and (max-width:1024px) {
+    .popup-overlay {
+        padding-top: 4rem;
+    }
+}
